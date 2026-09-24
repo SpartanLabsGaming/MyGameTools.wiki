@@ -1,4 +1,14 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SpartanLabsGaming/MyGameTools/master/docs/brand/spartan-gaming-logo.png" alt="Spartan Gaming" width="140">
+
 # GameTools
+
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.spartanlabsgaming/gametools?label=Maven%20Central&color=a3182a)](https://central.sonatype.com/artifact/io.github.spartanlabsgaming/gametools)
+[![Docs](https://img.shields.io/badge/docs-Dokka-b87333)](https://spartanlabsgaming.github.io/MyGameTools/api/)
+[![Website](https://img.shields.io/badge/website-GitHub%20Pages-a3182a)](https://spartanlabsgaming.github.io/MyGameTools/)
+
+</div>
 
 GameTools is a Kotlin/JVM framework layer for 2D multiplayer games. It provides a game-object
 model, stats and buffs, spatial indexing, deterministic simulation support, maps and zones, and

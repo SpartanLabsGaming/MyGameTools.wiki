@@ -1,0 +1,2 @@
+<p align="center"><a href="https://github.com/SpartanLaboratories"><img src="https://raw.githubusercontent.com/SpartanLabsGaming/MyGameTools/master/docs/brand/spartan-laboratories-logo.png" alt="Spartan Laboratories" width="32" align="middle"></a> Spartan Gaming is a Spartan Laboratories company</p>
+<p align="center">© 2026 Spartan Gaming - Spartan Laboratories · <a href="https://spartanlabsgaming.github.io/MyGameTools/">Website</a> · <a href="https://spartanlabsgaming.github.io/MyGameTools/api/">API reference</a></p>
